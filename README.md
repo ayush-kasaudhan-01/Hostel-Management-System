@@ -70,4 +70,4 @@ Follow the prompts to enter the student ID and name, or to select a student for 
 
 ## Author
 
-Add your name here.
+Ayush Kasaudhan
